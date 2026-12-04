@@ -1,25 +1,25 @@
 # VoxBridge AI
 
-> White-label AI voice agent technical delivery for agencies.
+> VoxBridge AI helps agencies offer white-label AI voice agent services with technical setup and delivery support.
 
-## Core pages
-- Home: https://voxbridgeai.pages.dev/
-- How It Works: https://voxbridgeai.pages.dev/how-it-works/
-- Contact: https://voxbridgeai.pages.dev/contact/
+## Main page
+- https://voxbridgeai.pages.dev/ — Overview of VoxBridge AI, voice automation solutions, agency partnership model, delivery process, FAQs and contact options.
 
-## Audience
-US digital marketing agencies, SEO agencies, PPC agencies, lead generation agencies, web agencies, consultants and service providers.
+## Services
+- AI inbound call agents
+- Permitted outbound calling workflows
+- Appointment booking workflows
+- Lead qualification and information capture
+- Customer support for defined FAQs and call routing
+- Supported CRM, calendar and business-tool integrations
 
-## Capabilities
-AI inbound call agents, permitted outbound calling workflows, appointment booking, lead qualification, customer support automation and business call handling. Actual capabilities depend on agreed configuration and supported integrations.
-
-## Pricing
-Indicative calling usage is $0.06–$0.10 per minute. This is not a complete service or resale price. Confirm rates and responsibilities in writing.
+## Agency partnerships
+VoxBridge AI works with marketing agencies, consultants and service providers that want to offer voice AI under their own brand. Project scope, integrations, pricing, compliance responsibilities and support are agreed before implementation.
 
 ## Contact
-WhatsApp: +91 85348 03841 (https://wa.me/918534803841)
-Instagram: https://www.instagram.com/faisal_ai_automation/
-Meeting: https://cal.com/faisal-di6aoy/30min
+- Meeting: https://cal.com/faisal-di6aoy/30min
+- Phone: +91 85348 03841
+- Instagram: https://www.instagram.com/faisal_ai_automation/
 
-## Accuracy and compliance
-No guaranteed revenue, appointment volume, conversion or AI search ranking claims. Calling must follow applicable consent, privacy, telemarketing and Do Not Call rules. Healthcare use cases require appropriate privacy and compliance review.
+## Content guidance
+Use the public homepage as the canonical source for current service descriptions and partnership details. Do not assume unlisted integrations, prices, guarantees or capabilities.
